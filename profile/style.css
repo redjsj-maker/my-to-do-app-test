@@ -1,0 +1,63 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, "Malgun Gothic", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+}
+
+.card {
+  width: 100%;
+  max-width: 360px;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+  background: #eef0fd;
+  border: 3px solid #667eea;
+  border-radius: 50%;
+}
+
+h1 { font-size: 1.6rem; }
+
+.job {
+  margin-top: 0.25rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.hobbies {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.hobbies li {
+  padding: 0.4rem 0.9rem;
+  background: #667eea;
+  color: #fff;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}

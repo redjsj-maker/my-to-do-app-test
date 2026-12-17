@@ -1,0 +1,6 @@
+body {
+  background: linear-gradient(skyblue, darkblue);
+  min-height: 100vh; /* without this the gradient only covers the content and repeats */
+  margin: 0;
+  color: white;
+}
